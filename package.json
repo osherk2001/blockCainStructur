@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "bloom-filters": "^3.0.4",
+    "crypto-js": "^4.2.0",
+    "elliptic": "^6.6.1",
+    "init": "^0.1.2",
+    "merkle-tools": "^1.4.1"
+  }
+}
